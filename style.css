@@ -1,0 +1,71 @@
+body{
+    background-color: gray;
+}
+button{
+    text-align: end;
+}
+.menubar ul{
+    list-style-type: none;
+    background-color: rgba(31, 29, 29, 0.151);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    overflow: hidden;
+}
+.menubar a{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.menubar a:hover{
+    background-color: black;
+}
+.menubar li{
+    float: left;
+}
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 125%;
+}
+#CopyrightText {
+    font-size: 100%;
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.bar ul{
+    list-style-type: none;
+    background-color: rgba(31, 29, 29, 0.151);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    overflow: hidden;
+}
+.bar a{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.bar a:hover{
+    background-color: black;
+}
+.menu-icon {
+    height: 16px;
+    width: auto;
+    vertical-align: middle;
+    margin-right: 5px; 
+}
+h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button{
+   background-color: black;
+    color: white;
+} 
